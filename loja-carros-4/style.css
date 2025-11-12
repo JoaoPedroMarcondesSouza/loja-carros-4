@@ -1,0 +1,147 @@
+
+* {
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+font-family: Arial, sans-serif; 
+}
+
+body {
+background-color: #ffffff; 
+color: #000000;
+padding-top: 20px; 
+}
+
+
+
+.main-header {
+display: flex;
+align-items: center;
+justify-content: space-between; 
+max-width: 1200px;
+margin: 0 auto; 
+padding: 10px 20px;
+}
+
+.logo-container {
+display: flex;
+align-items: center;
+}
+
+.logo-container img {
+width: 100px; 
+height: 100px;
+border-radius: 50%;
+margin-right: 10px;
+
+background-color: #000000;
+padding: 5px;
+border: 1px solid #000000;
+}
+
+.logo-container h1 {
+font-size: 1.5em;
+font-weight: bold;
+}
+
+.main-nav ul {
+list-style: none;
+display: flex;
+gap: 10px;
+}
+
+.main-nav a {
+text-decoration: none;
+color: white; 
+background-color: #7b8e4e; 
+padding: 8px 15px;
+border-radius: 5px;
+font-weight: bold;
+font-size: 0.9em;
+transition: background-color 0.3s;
+}
+
+.main-nav a:hover {
+background-color: #5d6e3c;
+}
+
+
+
+.car-listing {
+display: grid;
+
+grid-template-columns: repeat(2, 1fr);
+gap: 20px;
+max-width: 900px; 
+margin: 40px auto; 
+padding: 0 20px;
+}
+
+
+
+.car-card {
+background-color: white;
+border: 1px solid #ddd;
+box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+display: flex;
+overflow: hidden; 
+}
+
+.car-image {
+width: 50%;
+height: auto;
+object-fit: cover;
+}
+
+.car-info {
+width: 50%; 
+padding: 15px;
+display: flex;
+flex-direction: column;
+justify-content: space-between;
+}
+
+.price-tag {
+color: #dd0000;
+font-size: 1.4em;
+font-weight: bolder;
+margin-bottom: 10px;
+}
+
+.car-info p {
+font-size: 0.9em;
+line-height: 1.5;
+margin-bottom: 15px;
+}
+
+.car-info p strong {
+font-size: 1.1em;
+}
+
+.proposal-button {
+background-color: #f7a627; 
+color: white;
+border: none;
+padding: 8px 15px;
+font-size: 1em;
+font-weight: bold;
+cursor: pointer;
+text-transform: uppercase;
+transition: background-color 0.3s;
+
+align-self: flex-start;
+}
+
+.proposal-button:hover {
+background-color: #e09618;
+}
+
+
+
+.footer-note {
+text-align: center;
+margin-top: 30px;
+padding: 10px;
+color: #000000;
+font-size: 0.8em;
+}
